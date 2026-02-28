@@ -1,0 +1,1 @@
+invalid session id: WebDriverError: The session identified by 356dd03b-c2b0-4cf3-86dd-96710c46aa03 is not known when running "element" with method "POST"
